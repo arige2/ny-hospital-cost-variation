@@ -1,0 +1,45 @@
+[0m17:44:58  Running with dbt=1.9.4
+[0m17:44:59  Registered adapter: snowflake=1.9.4
+[0m17:44:59  Found 9 models, 25 data tests, 1 sql operation, 1 source, 478 macros
+[0m17:44:59  
+[0m17:44:59  Concurrency: 4 threads (target='dev')
+[0m17:44:59  
+Previewing inline node:
+| DRG_DESCRIPTION      | SEVERITY_CODE | STAYS | COST_MEDIAN | SPREAD_RATIO_P90_P10 |
+| -------------------- | ------------- | ----- | ----------- | -------------------- |
+| NEONATE BIRTH WEI... |             2 |  1001 |    8,975.71 |                 26.1 |
+| OTHER AFTERCARE A... |             4 |  1795 |    7,113.22 |                 21.1 |
+| OTHER AFTERCARE A... |             3 |  2933 |   19,567.26 |                 19.4 |
+| NEONATE BIRTH WEI... |             2 |  1335 |   13,056.51 |                 18.7 |
+| NEONATE BIRTH WEI... |             3 |  2360 |    7,280.32 |                 17.2 |
+
+[0m17:45:02  Running with dbt=1.9.4
+[0m17:45:03  Registered adapter: snowflake=1.9.4
+[0m17:45:03  Found 9 models, 25 data tests, 1 sql operation, 1 source, 478 macros
+[0m17:45:03  
+[0m17:45:03  Concurrency: 4 threads (target='dev')
+[0m17:45:03  
+Previewing inline node:
+| FACILITY_NAME        | HOSPITAL_COUNTY | STAYS | COST_INDEX |
+| -------------------- | --------------- | ----- | ---------- |
+| University Hospit... | Kings           |  7234 |       2.32 |
+| Kings County Hosp... | Kings           | 17857 |       2.26 |
+| HealthAlliance Ho... | Ulster          |  6161 |       2.16 |
+| Metropolitan Hosp... | Manhattan       |  7787 |       2.09 |
+| BronxCare Hospita... | Bronx           | 20509 |       2.09 |
+
+[0m17:45:06  Running with dbt=1.9.4
+[0m17:45:07  Registered adapter: snowflake=1.9.4
+[0m17:45:07  Found 9 models, 25 data tests, 1 sql operation, 1 source, 478 macros
+[0m17:45:07  
+[0m17:45:07  Concurrency: 4 threads (target='dev')
+[0m17:45:07  
+Previewing inline node:
+| FACILITY_NAME        | HOSPITAL_COUNTY | STAYS | COST_INDEX |
+| -------------------- | --------------- | ----- | ---------- |
+| Nicholas H. Noyes... | Livingston      |  2143 |       0.20 |
+| Memorial Hosp of ... | Allegany        |  1845 |       0.28 |
+| St. James Hospital   | Steuben         |   890 |       0.29 |
+| Lakeview Center f... | Oswego          |  1182 |       0.30 |
+| St. Joseph's Hosp... | Chemung         |   962 |       0.31 |
+
