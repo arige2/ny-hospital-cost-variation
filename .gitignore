@@ -222,3 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 data/
+dbt/.user.yml
+dbt/target/
+dbt/logs/
