@@ -1,0 +1,50 @@
+version: 2
+
+models:
+  - name: dim_hospital
+    columns:
+      - name: hospital_key
+        tests: [unique, not_null]
+  - name: dim_diagnosis
+    columns:
+      - name: drg_code
+        tests: [unique, not_null]
+  - name: dim_severity
+    columns:
+      - name: severity_code
+        tests: [unique, not_null]
+  - name: dim_payer
+    columns:
+      - name: payer_key
+        tests: [unique, not_null]
+  - name: dim_patient_group
+    columns:
+      - name: patient_group_key
+        tests: [unique, not_null]
+
+  - name: fct_discharge
+    description: "One row per 2023 NY inpatient stay. Grain: discharge."
+    columns:
+      - name: discharge_id
+        tests: [unique, not_null]
+      - name: hospital_key
+        tests:
+          - relationships: {to: ref('dim_hospital'), field: hospital_key}
+      - name: drg_code
+        tests:
+          - relationships: {to: ref('dim_diagnosis'), field: drg_code}
+      - name: severity_code
+        tests:
+          - relationships: {to: ref('dim_severity'), field: severity_code}
+      - name: payer_key
+        tests:
+          - relationships: {to: ref('dim_payer'), field: payer_key}
+      - name: patient_group_key
+        tests:
+          - not_null
+          - relationships: {to: ref('dim_patient_group'), field: patient_group_key}
+
+  - name: mart_hospital_cost_index
+    columns:
+      - name: cost_index
+        tests: [not_null]

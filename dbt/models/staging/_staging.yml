@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: raw
+    database: NY_HEALTH
+    schema: RAW
+    tables:
+      - name: sparcs_discharges_2023
+        identifier: SPARCS_DISCHARGES_2023
+        description: "NY SPARCS de-identified inpatient discharges 2023, loaded as text from health.data.ny.gov (46xm-urtu)."
+
+models:
+  - name: stg_sparcs__discharges
+    description: "One row per 2023 hospital stay, typed and cleaned."
+    columns:
+      - name: discharge_id
+        tests: [unique, not_null]
+      - name: total_costs_usd
+        tests: [not_null]
+      - name: length_of_stay_days
+        tests: [not_null]
+      - name: severity_code
+        tests:
+          - accepted_values:
+              values: [0, 1, 2, 3, 4]
+              quote: false

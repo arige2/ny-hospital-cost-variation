@@ -1,0 +1,16 @@
+name: ny_hospital
+version: "1.0.0"
+profile: ny_hospital
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+models:
+  ny_hospital:
+    staging:
+      +schema: STAGING
+      +materialized: view
+    marts:
+      +schema: MARTS
+      +materialized: table
