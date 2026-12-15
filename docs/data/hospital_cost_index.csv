@@ -1,0 +1,180 @@
+facility_id,facility_name,hospital_county,hospital_service_area,stays,actual_cost_usd,expected_cost_usd,cost_index
+000303,The University of Vermont Health Network - Elizabethtown Community Hospital,Essex,Capital/Adirond,635,11442132,9448373,1.21
+000325,The University of Vermont Health Network - Alice Hyde Medical Center,Franklin,Capital/Adirond,741,6435903,14899196,0.43
+001740,Staten Island University Hosp-North,Richmond,New York City,31088,702079814,751196383,0.93
+001186,North Central Bronx Hospital,Bronx,New York City,7210,211800340,129256673,1.64
+000599,Faxton-St Lukes Healthcare St Lukes Division,Oneida,Central NY,9961,110128627,201581134,0.55
+001099,SJRH - Park Care Pavilion,Westchester,Hudson Valley,7110,29574296,67987217,0.43
+001445,Harlem Hospital Center,Manhattan,New York City,10786,476604283,248793531,1.92
+000779,Good Samaritan Hospital of Suffern,Rockland,Hudson Valley,17438,272173833,297756558,0.91
+000678,F.F. Thompson Hospital,Ontario,Finger Lakes,5593,45120394,115129797,0.39
+001028,Newark-Wayne Community Hospital,Wayne,Finger Lakes,5041,43168757,90284506,0.48
+001446,NYU Langone Orthopedic Hospital,Manhattan,New York City,4707,240731873,154029483,1.56
+000339,United Memorial Medical Center North Street Campus,Genesee,Western NY,4552,40093038,90152445,0.44
+000411,Rochester General Hospital,Monroe,Finger Lakes,27740,499874424,784556504,0.64
+000085,Auburn Community Hospital,Cayuga,Central NY,4485,33629537,94736494,0.35
+001178,BronxCare Hospital Center,Bronx,New York City,20509,964037563,460433628,2.09
+001164,BronxCare Hospital Center,Bronx,New York City,3857,95564052,85362655,1.12
+000574,Niagara Falls Memorial Medical Center,Niagara,Western NY,3885,39174822,74650927,0.52
+001097,SJRH - St Johns Division,Westchester,Hudson Valley,7441,116595377,134707754,0.87
+000727,Oswego Hospital,Oswego,Central NY,3442,32976984,69063625,0.48
+000528,Nassau University Medical Center,Nassau,Long Island,15203,269180032,290100635,0.93
+000977,Cayuga Medical Center at Ithaca,Tompkins,Central NY,5950,88619170,120008559,0.74
+000058,United Health Services Hospitals Inc. - Wilson Medical Center,Broome,Southern Tier,13068,225487481,373989515,0.6
+000848,Ellis Hospital - Bellevue Woman's Care Center Division,Schenectady,Capital/Adirond,3608,32422277,30332068,1.07
+001466,Mount Sinai West,Manhattan,New York City,25357,546875490,528833492,1.03
+000379,Carthage Area Hospital Inc,Jefferson,Central NY,1106,20495177,11599079,1.77
+000889,Stony Brook Southampton Hospital,Suffolk,Long Island,4440,85302151,78160477,1.09
+000367,Samaritan Medical Center,Jefferson,Central NY,9039,92902329,164290124,0.57
+000213,Mercy Hospital of Buffalo,Erie,Western NY,17184,253016219,452180744,0.56
+000135,The University of Vermont Health Network - Champlain Valley Physicians Hospital,Clinton,Capital/Adirond,7766,159707511,171350301,0.93
+000401,Community Memorial Hospital Inc,Madison,Central NY,751,8684057,15301949,0.57
+003058,Montefiore Med Center - Jack D Weiler Hosp of A Einstein College Div,Bronx,New York City,24944,560362500,554021742,1.01
+000694,St Luke's Cornwall Hospital/Newburgh,Orange,Hudson Valley,10707,184065944,226077357,0.81
+001458,New York-Presbyterian Hospital - New York Weill Cornell Center,Manhattan,New York City,27619,1602090157,991062723,1.62
+000218,Sisters of Charity Hospital,Erie,Western NY,10951,128536998,212376857,0.61
+000012,Lakeview Center for Mental Health and Wellness,Oswego,Central NY,1182,8321418,27442833,0.3
+001626,Elmhurst Hospital Center,Queens,New York City,20588,559565887,429349222,1.3
+001437,New York-Presbyterian/Lower Manhattan Hospital,Manhattan,New York City,9344,257108700,189618570,1.36
+000043,Our Lady of Lourdes Memorial Hospital,Broome,Southern Tier,8524,123079602,190717157,0.65
+000699,Garnet Health Medical Center,Orange,Hudson Valley,20615,369334066,474513623,0.78
+000866,Corning Hospital,Steuben,Finger Lakes,4499,50152113,85514892,0.59
+000895,John T Mather Memorial Hospital of Port Jefferson New York Inc,Suffolk,Long Island,8374,187496911,205821752,0.91
+000146,Columbia Memorial Hospital,Columbia,Capital/Adirond,2961,45150506,70487969,0.64
+003067,Millard Fillmore Suburban Hospital,Erie,Western NY,17375,196125083,343747619,0.57
+000527,Mount Sinai South Nassau,Nassau,Long Island,20036,328569152,479771721,0.68
+001072,Montefiore New Rochelle Hospital,Westchester,Hudson Valley,5496,105958464,105870482,1.0
+000739,A.O. Fox Memorial Hospital,Otsego,Capital/Adirond,1129,12478430,24066877,0.52
+000924,South Shore University Hospital,Suffolk,Long Island,24623,466634644,625905242,0.75
+001469,Mount Sinai Morningside,Manhattan,New York City,16930,474990225,468825730,1.01
+001286,Brookdale Hospital Medical Center,Kings,New York City,13601,337744053,343828339,0.98
+000938,Peconic Bay Medical Center,Suffolk,Long Island,10827,174221033,226434897,0.77
+000818,Saratoga Hospital,Saratoga,Capital/Adirond,10411,120434181,230289602,0.52
+001738,Richmond University Medical Center,Richmond,New York City,13613,287339060,270747296,1.06
+000630,St. Joseph's Hospital Health Center,Onondaga,Central NY,17661,419001837,520084271,0.81
+000756,Samaritan Hospital,Rensselaer,Capital/Adirond,9669,76512796,243942916,0.31
+001169,Montefiore Medical Center - Henry & Lucy Moses Div,Bronx,New York City,34926,1056690646,1067451588,0.99
+001639,Mount Sinai Hospital - Mount Sinai Hospital of Queens,Queens,New York City,9652,176801620,233903178,0.76
+000776,Montefiore Nyack,Rockland,Hudson Valley,11797,191608145,249160294,0.77
+000330,Nathan Littauer Hospital,Fulton,Capital/Adirond,2350,20368697,45559398,0.45
+000413,Strong Memorial Hospital,Monroe,Finger Lakes,40987,1134994736,1455212050,0.78
+001463,NYU Langone Hospitals,Manhattan,New York City,47610,2265898375,1628273159,1.39
+000829,Ellis Hospital,Schenectady,Capital/Adirond,8842,171121445,275268913,0.62
+000513,Mercy Hospital,Nassau,Long Island,11595,176177316,259502921,0.68
+001324,Mount Sinai Brooklyn,Kings,New York City,8998,152544181,210611699,0.72
+001635,St Johns Episcopal Hospital So Shore,Queens,New York City,9068,167396555,191909523,0.87
+001630,Long Island Jewish Medical Center,Queens,New York City,39632,845233245,932853746,0.91
+001320,University Hospital of Brooklyn,Kings,New York City,7234,378584282,162962175,2.32
+000490,Glen Cove Hospital,Nassau,Long Island,5703,143532286,137045173,1.05
+000550,Syosset Hospital,Nassau,Long Island,3952,62494991,93249690,0.67
+001098,St. Joseph's Medical Center,Westchester,Hudson Valley,2920,108730309,60798290,1.79
+000409,Highland Hospital,Monroe,Finger Lakes,16924,156838235,331098628,0.47
+000362,Little Falls Hospital,Herkimer,Central NY,681,4491232,12979515,0.35
+000005,St. Peter's Hospital,Albany,Capital/Adirond,21902,319291436,610005554,0.52
+000245,Stony Brook University Hospital,Suffolk,Long Island,34101,1301450538,944823039,1.38
+001172,Lincoln Medical & Mental Health Center,Bronx,New York City,17376,581149349,406483072,1.43
+000752,Putnam Hospital,Putnam,Hudson Valley,3290,57082523,83887726,0.68
+000708,Bon Secours Community Hospital,Orange,Hudson Valley,2705,57474702,52038104,1.1
+000636,Crouse Hospital,Onondaga,Central NY,19934,252550516,445980228,0.57
+001045,White Plains Hospital Center,Westchester,Hudson Valley,24149,432628826,579100946,0.75
+000518,Long Island Jewish Valley Stream,Nassau,Long Island,10144,202755491,238270411,0.85
+001439,Mount Sinai Beth Israel,Manhattan,New York City,11117,268884005,276073780,0.97
+000128,Chenango Memorial Hospital Inc,Chenango,Southern Tier,1238,11745252,24371175,0.48
+000815,Canton-Potsdam Hospital,St Lawrence,Central NY,4843,34629719,89790836,0.39
+000103,UPMC Chautauqua at WCA,Chautauqua,Western NY,6096,59548219,120918118,0.49
+003376,Cohen Children's Medical Center,Queens,New York City,18675,301262950,362746866,0.83
+001153,Wyoming County Community Hospital,Wyoming,Western NY,1772,18733619,32185181,0.58
+000775,Helen Hayes Hospital,Rockland,Hudson Valley,1420,73919050,36585856,2.02
+001309,Interfaith Medical Center,Kings,New York City,5660,96113567,125443733,0.77
+001133,St. Joseph's MC-St. Vincent's Westchester Division,Westchester,Hudson Valley,2617,36871298,56344347,0.65
+000541,North Shore University Hospital,Nassau,Long Island,49154,1187757302,1380513805,0.86
+000552,Plainview Hospital,Nassau,Long Island,8167,167445798,191884167,0.87
+000628,UPSTATE University Hospital at Community General,Onondaga,Central NY,9815,180947885,206764385,0.88
+000216,Roswell Park Cancer Institute,Erie,Western NY,4272,114851350,166110350,0.69
+001438,Bellevue Hospital Center,Manhattan,New York City,28262,1231072133,763725199,1.61
+001122,New York-Presbyterian Westchester,Westchester,Hudson Valley,11835,365145673,282297561,1.29
+000098,"Brooks-TLC Hospital System, Inc.",Chautauqua,Western NY,1002,12080173,19175162,0.63
+003975,New York-Presbyterian Hospital - Allen Hospital,Manhattan,New York City,11948,364397809,271381951,1.34
+000870,St. James Hospital,Steuben,Finger Lakes,890,5444320,19016467,0.29
+001628,Flushing Hospital Medical Center,Queens,New York City,12478,134134947,189548675,0.71
+001629,Jamaica Hospital Medical Center,Queens,New York City,15720,246698285,390955342,0.63
+000943,St Catherine of Siena Hospital,Suffolk,Long Island,10889,140760026,246283710,0.57
+000397,Oneida Health Hospital,Madison,Central NY,2661,24551152,49041275,0.5
+000001,Albany Medical Center Hospital,Albany,Capital/Adirond,36208,672321114,1161646937,0.58
+000192,Northern Dutchess Hospital,Dutchess,Hudson Valley,6063,68800763,115090058,0.6
+000181,Vassar Brothers Medical Center,Dutchess,Hudson Valley,21892,347838343,597479090,0.58
+001139,Westchester Medical Center,Westchester,Hudson Valley,25432,1191631642,863705071,1.38
+000551,St. Joseph Hospital,Nassau,Long Island,6285,90229871,146631411,0.62
+000798,Claxton-Hepburn Medical Center,St Lawrence,Central NY,509,4282398,10962184,0.39
+001176,SBH Health System,Bronx,New York City,14116,223951161,330004830,0.68
+000896,St. Charles Hospital,Suffolk,Long Island,10125,113687123,183386131,0.62
+001306,NewYork-Presbyterian Brooklyn Methodist Hospital,Kings,New York City,28602,1007846876,676388631,1.49
+000511,NYU Langone Hospital-Long Island,Nassau,Long Island,36560,1380365560,931950923,1.48
+001168,Montefiore Medical Center-Wakefield Hospital,Bronx,New York City,15330,353472680,366933687,0.96
+001301,Kings County Hospital Center,Kings,New York City,17857,990153303,438978640,2.26
+001454,Metropolitan Hospital Center,Manhattan,New York City,7787,363468199,173755645,2.09
+UNKNOWN,Redacted for Confidentiality,,,5333,89789538,85479135,1.05
+000598,St Elizabeth Medical Center,Oneida,Central NY,7477,115189599,202018547,0.57
+001464,New York-Presbyterian Hospital - Columbia Presbyterian Center,Manhattan,New York City,44387,2282970251,1520940634,1.5
+000704,St Anthony Community Hospital,Orange,Hudson Valley,2086,32342011,33061852,0.98
+000676,Clifton Springs Hospital and Clinic,Ontario,Finger Lakes,2800,21460443,57613154,0.37
+000971,Garnet Health Medical Center - Catskills,Sullivan,Hudson Valley,3557,46019287,68295538,0.67
+001453,Memorial Hospital for Cancer and Allied Diseases,Manhattan,New York City,24048,1348250433,1078466270,1.25
+001117,Northern Westchester Hospital,Westchester,Hudson Valley,10277,204915750,197159500,1.04
+000118,St. Joseph's Hospital,Chemung,Finger Lakes,962,6402062,20897250,0.31
+001305,Maimonides Medical Center,Kings,New York City,31076,702775775,722952257,0.97
+001175,Calvary Hospital Inc,Bronx,New York City,2054,92248197,52955734,1.74
+000267,Kenmore Mercy Hospital,Erie,Western NY,5959,79599723,153314765,0.52
+000383,Lewis County General Hospital,Lewis,Central NY,784,11798558,15432451,0.76
+000583,Mount St. Mary's Hospital and Health Center,Niagara,Western NY,3153,61478125,57804553,1.06
+000066,Olean General Hospital,Cattaraugus,Western NY,6093,45996531,126322806,0.36
+000913,Huntington Hospital,Suffolk,Long Island,20943,391377616,462386569,0.85
+001633,Queens Hospital Center,Queens,New York City,12188,299155990,257824765,1.16
+001294,NYC Health + Hospitals/South Brooklyn Health,Kings,New York City,13918,436454570,309161291,1.41
+001737,Staten Island University Hospital Prince's Bay,Richmond,New York City,7357,128908376,149743521,0.86
+001637,NewYork-Presbyterian/Queens,Queens,New York City,28247,650913672,709938867,0.92
+001692,Woodhull Medical & Mental Health Center,Kings,New York City,8161,336156024,172847207,1.94
+001039,NewYork-Presbyterian/Hudson Valley Hospital,Westchester,Hudson Valley,8038,107660106,169529395,0.64
+000471,The Unity Hospital of Rochester,Monroe,Finger Lakes,18785,270674544,395551696,0.68
+000885,Long Island Community Hospital at NYU Langone Health,Suffolk,Long Island,8594,298776125,264563419,1.13
+001046,Winifred Masterson Burke Rehabilitation Hospital,Westchester,Hudson Valley,2848,72284727,72625610,1.0
+001129,Phelps Hospital,Westchester,Hudson Valley,7226,216377857,162549146,1.33
+000208,John R. Oishei Children's Hospital,Erie,Western NY,12859,232546501,250223117,0.93
+000635,University Hospital SUNY Health Science Center,Onondaga,Central NY,21046,695958878,716184438,0.97
+000804,Massena Hospital,St Lawrence,Central NY,1195,11788699,20486719,0.58
+001061,Montefiore Mount Vernon Hospital,Westchester,Hudson Valley,1936,30443458,39643343,0.77
+000812,Gouverneur Hospital,St Lawrence,Central NY,517,2726854,7493526,0.36
+010139,New York-Presbyterian David H. Koch Center,Manhattan,New York City,15732,198614067,181206389,1.1
+001047,New York-Presbyterian Westchester Behavioral Health Center,Westchester,Hudson Valley,3165,136248911,95617546,1.42
+001447,Hospital for Special Surgery,Manhattan,New York City,9768,472082606,327364918,1.44
+001304,NYU Langone Hospital-Brooklyn,Kings,New York City,28281,1000073137,660705018,1.51
+000989,HealthAlliance Hospital Mary's Avenue Campus,Ulster,Hudson Valley,6161,272198311,126261908,2.16
+001638,Long Island Jewish Forest Hills,Queens,New York City,14916,195371651,273963990,0.71
+000116,Arnot Ogden Medical Center,Chemung,Finger Lakes,7830,92209620,152549405,0.6
+000831,Sunnyview Hospital and Rehabilitation Center,Schenectady,Capital/Adirond,2043,42277680,67094708,0.63
+001165,Jacobi Medical Center,Bronx,New York City,20152,718781927,488625805,1.47
+000292,Sisters of Charity Hospital - St. Joseph Campus,Erie,Western NY,1117,14768824,21378888,0.69
+000039,Memorial Hosp of Wm F & Gertrude F Jones A/K/A Jones Memorial Hosp,Allegany,Western NY,1845,9329035,33385504,0.28
+000393,Nicholas H. Noyes Memorial Hospital,Livingston,Finger Lakes,2143,8864831,44255904,0.2
+000158,Guthrie Cortland Medical Center,Cortland,Central NY,3710,41634167,71745757,0.58
+000671,Geneva General Hospital,Ontario,Finger Lakes,2510,32094359,55484485,0.58
+000042,United Health Services Hospitals Inc. - Binghamton General Hospital,Broome,Southern Tier,3353,53101887,89120101,0.6
+001456,Mount Sinai Hospital,Manhattan,New York City,48929,1782616262,1641430360,1.09
+000210,Erie County Medical Center,Erie,Western NY,15272,416635395,405656433,1.03
+000207,Buffalo General Medical Center,Erie,Western NY,23432,576967300,802935967,0.72
+000324,Adirondack Medical Center-Saranac Lake Site,Franklin,Capital/Adirond,2187,44510965,51254771,0.87
+000180,Mid-Hudson Valley Division of Westchester Medical Center,Dutchess,Hudson Valley,8432,230739340,195041866,1.18
+000484,St. Mary's Healthcare,Montgomery,Capital/Adirond,3466,40786852,70039049,0.58
+001005,Glens Falls Hospital,Warren,Capital/Adirond,11989,168019615,250077218,0.67
+000280,Bertrand Chaffee Hospital,Erie,Western NY,696,3205945,9542355,0.34
+000563,St. Francis Hospital & Heart Center,Nassau,Long Island,19499,400865391,598347991,0.67
+000746,Mary Imogene Bassett Hospital,Otsego,Capital/Adirond,9104,169379601,237099358,0.71
+001293,Maimonides Midwood Community Hospital,Kings,New York City,4492,107094799,103630735,1.03
+000891,Stony Brook Eastern Long Island Hospital,Suffolk,Long Island,1576,27177095,23017144,1.18
+001288,Brooklyn Hospital Center - Downtown Campus,Kings,New York City,11749,198016525,224665744,0.88
+010355,David H. Koch Center For Cancer Care,Manhattan,New York City,1138,34025082,30424514,1.12
+001318,Wyckoff Heights Medical Center,Kings,New York City,12038,145263073,235800034,0.62
+000589,"Rome Memorial Hospital, Inc",Oneida,Central NY,3621,35250151,67558457,0.52
+000925,Good Samaritan Hospital Medical Center,Suffolk,Long Island,25904,397228677,627462771,0.63
+001450,Lenox Hill Hospital,Manhattan,New York City,31167,678921986,769030080,0.88
+015478,Wynn Hospital,Oneida,Central NY,2303,34562828,52728745,0.66
