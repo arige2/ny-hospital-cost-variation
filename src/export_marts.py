@@ -18,6 +18,7 @@ def main() -> None:
             cur.execute(f"select * from MARTS.{table}")
             df = cur.fetch_pandas_all()
             df.columns = [c.lower() for c in df.columns]
+            df = df.sort_values(list(df.columns)).reset_index(drop=True)
             name = table.removeprefix("MART_").lower()
             df.to_excel(writer, sheet_name=name, index=False)
             df.to_csv(CSV_DIR / f"{name}.csv", index=False)
