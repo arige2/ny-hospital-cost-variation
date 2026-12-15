@@ -225,3 +225,5 @@ __marimo__/
 dbt/.user.yml
 dbt/target/
 dbt/logs/
+.venv-airflow/
+airflow/
