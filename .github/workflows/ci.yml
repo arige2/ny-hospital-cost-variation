@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    env:
+      SNOWFLAKE_ACCOUNT: ci-placeholder
+      SNOWFLAKE_USER: ci-placeholder
+      SNOWFLAKE_PRIVATE_KEY_PATH: /tmp/no-key.p8
+      SNOWFLAKE_ROLE: ci-placeholder
+      SNOWFLAKE_WAREHOUSE: ci-placeholder
+      SNOWFLAKE_DATABASE: ci-placeholder
+      DO_NOT_TRACK: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Unit tests (AI guardrails; golden tests skip without Snowflake)
+        run: pytest -v
+
+      - name: dbt parse (checks every model, test and ref without logging in)
+        working-directory: dbt
+        run: dbt parse --profiles-dir .
+
+      - name: DAG file compiles
+        run: python -m py_compile dags/ny_hospital_pipeline.py
